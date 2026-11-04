@@ -5,4 +5,4 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/). Versioname
 ## [Não lançado]
 
 ### Adicionado
-- `GOVERNANCA.md` (padrão Cooperacre v1.0) e este changelog. O histórico anterior a 2026-10-20 está no git.
+- `GOVERNANCA.md` (padrão Cooperacre v1.0) e este changelog. O histórico anterior a 20/10/2026 está no git.

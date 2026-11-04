@@ -1,6 +1,6 @@
 # Governança
 
-> **Padrão Cooperacre v1.2 (2026-10-23).** Cópia do modelo mantido em
+> **Padrão Cooperacre v1.3 (03/11/2026).** Cópia do modelo mantido em
 > `Cooperacre/manual-sistemas`, pasta `modelos/`. Não editar aqui: mudança no
 > padrão é feita no modelo e copiada para todos os projetos. O que é
 > específico deste sistema (como publicar, onde ficam as credenciais, o banco)
@@ -38,7 +38,9 @@ Valem para quem desenvolve e para assistentes de IA.
   de usar, rodar ou publicar; MINOR para funcionalidade nova; PATCH para
   correção. Quando o projeto tem número de versão no código (`package.json`,
   `versao.py`), ele acompanha o changelog.
-- Data absoluta (AAAA-MM-DD). Cada item diz primeiro o que muda para quem
+- Data absoluta no padrão brasileiro (DD/MM/AAAA), inclusive no título da
+  versão (`## [0.2.0] - 03/11/2026`), diferente do Keep a Changelog
+  original, que usa AAAA-MM-DD. Cada item diz primeiro o que muda para quem
   usa, depois o detalhe técnico, se precisar. Projeto com vários módulos:
   cada item diz o módulo.
 - O que ainda não foi publicado fica em `## [Não lançado]`.
