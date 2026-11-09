@@ -1,6 +1,6 @@
 # Governança
 
-> **Padrão Cooperacre v1.3 (03/11/2026).** Cópia do modelo mantido em
+> **Padrão Cooperacre v1.4 (09/11/2026).** Cópia do modelo mantido em
 > `Cooperacre/manual-sistemas`, pasta `modelos/`. Não editar aqui: mudança no
 > padrão é feita no modelo e copiada para todos os projetos. O que é
 > específico deste sistema (como publicar, onde ficam as credenciais, o banco)
@@ -63,9 +63,16 @@ Valem para quem desenvolve e para assistentes de IA.
   `comissao/`).
 - Testes, simuladores e dados fictícios ficam em `tests/`. Dados reais usados
   só para conferência local ficam em `local/`, fora do git.
-- `CLAUDE.md` versionado e enxuto: contexto, onde testar e regras do projeto.
-  O que é só da máquina ou sensível (caminhos locais, quem usa, dados de
-  acesso que não são segredo) vai para `CLAUDE.local.md`, fora do git.
+- `CLAUDE.md` versionado e enxuto: o que outra pessoa, em outra máquina,
+  precisa para manter o sistema (stack, onde testar, como publicar e as regras
+  de que o código depende). Detalhes, dado sensível e contexto de negócio
+  (contrato, valores, quem usa, caminhos locais) vão para `CLAUDE.local.md`,
+  fora do git e sem backup por ele.
+- Projeto novo parte de `modelos/README-modelo.md`, `modelos/CLAUDE-modelo.md`
+  e `modelos/CLAUDE.local-modelo.md`.
+- Hospedagem que publica a pasta do repositório (Netlify, GitHub Pages)
+  bloqueia na configuração o que não é do site: `*.md`, `docs/`, testes e
+  `.claude/`. Senão o `CLAUDE.md` e a documentação ficam abertos na internet.
 - Documento de planejamento (PRD) vive enquanto o sistema é construído. Na
   entrega sem pendências, é apagado; o que continua valendo (decisões,
   funcionamento de integrações, próximos passos) passa para `docs/`, e a

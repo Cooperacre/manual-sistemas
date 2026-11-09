@@ -30,6 +30,8 @@ Todo sistema é organizado do mesmo jeito, para que quem chegar depois encontre 
 - **Raiz limpa.** Na pasta principal ficam só os arquivos padrão (apresentação, histórico de mudanças, orientação para a IA, governança) e o que a ferramenta exige ali. O resto fica em pastas.
 - **Pastas gerais em inglês, regra de negócio em português.** Pastas comuns a qualquer sistema seguem o nome usual do mercado (`docs/`, `tests/`, `scripts/`); o que é do negócio da cooperativa fica em português (`lote.js`, `comissao/`).
 - **Testes em pasta própria.** Testes e dados fictícios ficam em `tests/`; dados reais usados só para conferência ficam numa pasta local, fora do repositório.
+- **Orientação em dois arquivos.** A orientação para a IA que vai para o repositório traz só o necessário para manter o sistema de outro computador. Detalhes, dados sensíveis e contexto de negócio ficam num arquivo local, fora do repositório.
+- **Site publicado não expõe documentação.** Quando a hospedagem publica a pasta do projeto inteira, a configuração bloqueia os documentos internos, para que não fiquem abertos na internet.
 - **Planejamento tem prazo.** O documento de planejamento serve enquanto o sistema é construído. Na entrega, o que continua valendo vira documentação, e o documento sai, ficando no histórico.
 
 Sistemas já em uso não mudam de pasta só para seguir essa regra: ela vale para sistemas novos e para reorganizações planejadas, porque renomear pode quebrar endereços e publicações.
