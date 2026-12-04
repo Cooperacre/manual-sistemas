@@ -45,6 +45,7 @@ Até 50 pedidos por dia eram inseridos à mão nos controles dos setores. O sist
 | **22/09/2026** | Versão CGV ganha suporte a castanha, além de palmito e polpa |
 | **set/2026** | Em uso, aplicativo instalado nos computadores dos setores |
 | **20/10/2026** | Cada setor passa a ter o seu aplicativo, e entra o módulo da Lojinha |
+| **dez/2026** | A Lojinha ganha a conferência da planilha do balcão |
 
 </div>
 
@@ -71,7 +72,7 @@ Até 50 pedidos por dia eram inseridos à mão nos controles dos setores. O sist
 
 **Versão CGV (Cobrança):** a partir dos números de nota, monta a planilha da C.G.V. de Clientes Diversos, uma para cada produto: polpa, palmito e castanha.
 
-**Módulo Lojinha (Estoque Balcão):** a partir dos números das NFC-e (a nota fiscal de venda ao consumidor), gera uma aba para cada aba da planilha de estoque do balcão, com as linhas de saída prontas para colar, em ordem de data de faturamento e já com as fórmulas de total e saldo.
+**Módulo Lojinha (Estoque Balcão):** a partir dos números das NFC-e (a nota fiscal de venda ao consumidor), gera uma aba para cada aba da planilha de estoque do balcão, com as linhas de saída prontas para colar, em ordem de data de faturamento e já com as fórmulas de total e saldo. O botão **Conferir planilha** lê a planilha do balcão sem alterar nada, aponta linhas repetidas, diferenças, vendas que ficaram de fora e fórmulas quebradas, e gera só o que falta lançar.
 
 **Em todos os módulos:** lê a aba DADOS do Controle de Saída (planilha online) diretamente, sem exportar nem copiar dados, e gera um arquivo `.xlsx` pronto para copiar e colar.
 
@@ -131,6 +132,20 @@ Resultado da versão CGV (polpa): uma linha por nota, com quilos e valor de cada
 ![Planilha gerada pela versão CGV, polpa](../../../assets/controledevendas/tabela-cgv.png)
 
 *Exemplos com dados fictícios (clientes, vendedores e valores inventados), calculados pelo próprio sistema. A planilha gerada não traz cabeçalho, porque cola direto no controle do setor; os títulos das colunas foram acrescentados aqui só para leitura.*
+
+**Módulo Lojinha**, tela de entrada:
+
+<div class="cx-print-estreito">
+
+![Tela do módulo Lojinha](../../../assets/controledevendas/tela-lojinha.png)
+
+</div>
+
+Resultado da Lojinha: uma linha por NFC-e em cada aba (trecho das colunas preenchidas):
+
+![Planilha gerada pelo módulo Lojinha](../../../assets/controledevendas/tabela-lojinha.png)
+
+*Dados fictícios, gerados pelo próprio sistema.*
 
 ## Planilhas relacionadas
 

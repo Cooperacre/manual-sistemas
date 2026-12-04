@@ -10,6 +10,10 @@ O número atual vive em `package.json` (`version`, hoje 0.1.0).
 - Fichas do BaixarXML (em uso) e do CooperAcesso (pronto para uso). O catálogo passa a ter 25 soluções.
 - Consulta Meta: lançamento contábil da transferência, calculadora de juros e quem lançou e baixou o pagamento, com prints.
 - Controle de Vendas: módulo da Lojinha. Meta Pipeline: botão de atualizar a planilha e conferência dos totais.
+- Análise Comercial: meta orçada por ciclo, vários ciclos somados, pacotes por vendedor, peso pela embalagem e contato do cliente.
+- Comissão: ficha por vendedor e em partes, avisos de nota paga sem baixa e de peso errado, supermercado separado.
+- Controle de Vendas: conferência da planilha do balcão e prints da Lojinha.
+- Onde está o código: BaixarXML e CooperAcesso, agora com repositório na organização.
 - `CLAUDE.md`: lista do que muda junto quando uma ficha entra ou muda.
 - `GOVERNANCA.md` (padrão Cooperacre v1.0) e este changelog. O histórico anterior a 20/10/2026 está no git.
 - Modelos de partida em `modelos/`: `README-modelo.md`, `CLAUDE-modelo.md` e `CLAUDE.local-modelo.md`, para o padrão de README e a divisão entre os dois CLAUDE ficarem escritos.

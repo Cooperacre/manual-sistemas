@@ -41,6 +41,8 @@ import { Badge, Card, CardGrid } from '@astrojs/starlight/components';
 |---|---|
 | **jul/2026** | Início do desenvolvimento, a pedido de Kássio (gestor comercial) |
 | **set/2026** | Em uso por Kássio, Paulo e Maxsuel, pela rede privada |
+| **nov/2026** | A pedido de Paulo: meta orçada por ciclo e soma de vários ciclos |
+| **dez/2026** | A pedido de Paulo: pacotes por vendedor e peso calculado pela embalagem |
 
 </div>
 
@@ -69,9 +71,11 @@ Tudo é medido em três números: **receita, peso e unidades**. O que muda é o 
 
 **Auditoria de qualquer número:** todo indicador, barra ou linha abre a lista de pedidos que o compõe, e a soma bate com o número de origem. Isso vale também para o que ainda não foi faturado, que pode ser conferido pedido a pedido em segundos.
 
-**Carteira de clientes:** todos os clientes ativos, ranking dos maiores, segmentação por tempo sem comprar, grupos por CNPJ (matriz e filiais somadas), retenção (quem volta, quem comprou só uma vez, quem está em risco) e a agenda de recompra, que mostra quando cada cliente deve voltar a comprar, pela cadência do próprio histórico.
+**Carteira de clientes:** todos os clientes ativos, contato do cadastro na tela de cada um, ranking dos maiores, segmentação por tempo sem comprar, grupos por CNPJ (matriz e filiais somadas), retenção (quem volta, quem comprou só uma vez, quem está em risco) e a agenda de recompra, que mostra quando cada cliente deve voltar a comprar, pela cadência do próprio histórico.
 
-**Desempenho de vendedores e promotores:** ranking da carteira comercial, diagnóstico individual que compara cada pessoa com os pares do mesmo papel, ritmo de venda e metas de cadência de visita.
+**Desempenho de vendedores e promotores:** ranking da carteira comercial, diagnóstico individual que compara cada pessoa com os pares do mesmo papel, ritmo de venda e metas de cadência de visita. A tela de desempenho por ciclo de comissão compara o orçado com o realizado de cada vendedor, abre o dia a dia e permite somar vários ciclos seguidos.
+
+**Cotas de polpa:** em cada sabor, a quantidade de pacotes vendida por vendedor, por tamanho de embalagem. O peso é calculado pela quantidade de pacotes e pelo tamanho da embalagem.
 
 **Metas:** meta de quilos do ano, metas mensais com crescimento sobre o mês-base e metas próprias dos contratos institucionais (secretarias e órgãos), acompanhadas à parte da carteira comercial.
 
@@ -103,7 +107,7 @@ O painel auxilia o Comercial com informações rápidas e indicadores (KPIs, os 
   <Card title="Quem pediu" icon="pencil">
     **Kássio**, gestor comercial, que definiu a lógica e as regras de negócio do sistema.
 
-    **Paulo**, gestor de polpas, que definiu o formato de alguns relatórios.
+    **Paulo**, gestor de polpas, que definiu o formato de alguns relatórios e pediu o acompanhamento da meta orçada por ciclo, a soma de vários ciclos, os pacotes por vendedor e o peso pela embalagem.
   </Card>
   <Card title="Quem usa" icon="laptop">
     **Kássio**, **Paulo** e **Maxsuel**.

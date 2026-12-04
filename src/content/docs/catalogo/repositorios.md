@@ -22,6 +22,8 @@ Os repositórios são **privados**: abrem só para quem está conectado ao GitHu
 | [Meta Pipeline](/catalogo/meta-pipeline/) | [github.com/Cooperacre/meta-pipeline](https://github.com/Cooperacre/meta-pipeline) |
 | [Controle de Vendas](/catalogo/controledevendas/) | [github.com/Cooperacre/controle-vendas](https://github.com/Cooperacre/controle-vendas) |
 | [Filial IV (manual)](/catalogo/filial-4/) | [github.com/Cooperacre/manual-filial-iv](https://github.com/Cooperacre/manual-filial-iv) |
+| [BaixarXML](/automacoes/baixarxml/) | [github.com/Cooperacre/baixarxml](https://github.com/Cooperacre/baixarxml) |
+| [CooperAcesso](/catalogo/cooperacesso/) | [github.com/Cooperacre/cooperacesso](https://github.com/Cooperacre/cooperacesso) |
 | Este manual | [github.com/Cooperacre/manual-sistemas](https://github.com/Cooperacre/manual-sistemas) |
 
 </div>

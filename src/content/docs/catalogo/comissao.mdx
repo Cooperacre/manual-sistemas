@@ -61,6 +61,9 @@ Quando a divergência aparece no dia em que aconteceu, ela se corrige em minutos
 | **jul/2026** | Pedido conjunto de Paulo e Auricélio (comercial polpa) e Giulia (cobrança). Início do desenvolvimento |
 | **set/2026** | Kássio pede um novo layout de ficha, separando o valor do período atual do histórico em aberto |
 | **set/2026** | Novo layout em uso desde o fim do mês. Em uso: painel de auditoria diária + gerador de ficha no fechamento |
+| **out/2026** | A pedido de Giulia: ficha por vendedor e em partes, com conferência automática |
+| **nov/2026** | A pedido de Giulia: aviso de nota paga sem baixa no Meta e supermercado separado nos períodos anteriores |
+| **dez/2026** | A pedido de Giulia: aviso de pedido de polpa com peso errado |
 </div>
 
 ## Pontos fortes
@@ -89,6 +92,8 @@ Quando a divergência aparece no dia em que aconteceu, ela se corrige em minutos
 - A **data** de pedido ou de pagamento divergente entre as fontes
 - **Percentual de comissão errado** numa linha (cliente com regra especial lançado com o percentual padrão)
 - **Pagamento lançado antes do próprio pedido** (indício de erro de digitação de data)
+- Nota **paga na planilha de Cobranças e ainda sem baixa** no Meta
+- Pedido de polpa com **peso diferente** da quantidade de pacotes vezes a embalagem
 
 ![Resumo do painel: comissão do ciclo, vendas do período e divergências encontradas](../../../assets/comissao/dashboard-resumo.png)
 
@@ -99,6 +104,8 @@ Trecho da lista de divergências encontradas entre Comercial e Cobranças, com o
 ## Gerador da ficha de comissão
 
 Aplicativo de computador, sem precisar de internet, usado no fechamento. O usuário escolhe o período de pagamento e clica em "Gerar ficha": o sistema lê as mesmas fontes já conferidas pelo painel e produz um Excel com uma aba por vendedor, com o detalhado do período em aberto, o detalhado do período atual, o resumo de valores em aberto e o resumo do ciclo (vendido e pago, separando período atual de anteriores).
+
+Dá para gerar a ficha de um vendedor só ou dividir o período em partes. Depois de gravar, o próprio sistema relê o arquivo e confere os valores. Supermercado, que tem regra própria, e demais clientes saem em blocos separados, cada um com a sua assinatura.
 
 <div class="cx-print-estreito">
 
@@ -122,7 +129,7 @@ A conferência entre os três controles passou a acontecer **todo dia**, em vez 
 
     **Giulia**, cobrança.
 
-    Pedido feito em conjunto.
+    Pedido inicial feito em conjunto. As melhorias de outubro a dezembro foram pedidas por **Giulia**.
   </Card>
   <Card title="Quem usa" icon="laptop">
     **Giulia**: faz o fechamento e gera as fichas.
