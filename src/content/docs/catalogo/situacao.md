@@ -7,7 +7,7 @@ Visão rápida para auditar o que está em cada estágio. Cada item leva à sua 
 
 ## Em uso
 
-<p class="cx-resumo-secao"><strong>20 soluções</strong> em uso no dia a dia.</p>
+<p class="cx-resumo-secao"><strong>21 soluções</strong> em uso no dia a dia.</p>
 
 <div class="tabela-situacao">
 
@@ -17,8 +17,9 @@ Visão rápida para auditar o que está em cada estágio. Cada item leva à sua 
 | [Análise Comercial](/catalogo/analisecomercial/) | Sistema | Comercial |
 | [Comissão](/catalogo/comissao/) | Sistema | Comercial e Cobrança |
 | [Conciliador Contábil](/catalogo/contabil/) | Automação | Contábil |
+| [BaixarXML](/automacoes/baixarxml/) | Automação | Contábil |
 | [Consulta Meta](/catalogo/consultameta/) | Sistema | Comercial, Cobrança e Contábil |
-| [Controle de Vendas](/catalogo/controledevendas/) | Automação | Comercial e Cobrança |
+| [Controle de Vendas](/catalogo/controledevendas/) | Automação | Comercial, Cobrança e Lojinha |
 | [Net Monitor](/catalogo/netmonitor/) | Sistema | T.I. |
 | [Controle de Saída](/catalogo/controle-de-saida/) | Planilha | Comercial |
 | [Transferência Estoque Balcão](/planilhas/transferencia-estoque-balcao/) | Planilha | Comercial |
@@ -38,7 +39,7 @@ Visão rápida para auditar o que está em cada estágio. Cada item leva à sua 
 
 ## Pronto para uso
 
-<p class="cx-resumo-secao"><strong>2 soluções</strong>, já entregues e aguardando a decisão de adoção.</p>
+<p class="cx-resumo-secao"><strong>3 soluções</strong>, já entregues e aguardando a decisão de adoção.</p>
 
 <div class="tabela-situacao">
 
@@ -46,6 +47,7 @@ Visão rápida para auditar o que está em cada estágio. Cada item leva à sua 
 |---|---|---|
 | [CooperConecta](/catalogo/cooperconecta/) | Sistema | Apresentação do sistema aos setores e início do uso com um grupo inicial |
 | [Cooperlog](/catalogo/cooperlog/) | Sistema | Início do uso por Maxsuel, treinamento curto e primeiro carregamento real |
+| [CooperAcesso](/catalogo/cooperacesso/) | Sistema | Lista de convidados confirmada de um evento e teste com o convite impresso |
 
 </div>
 

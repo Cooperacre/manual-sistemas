@@ -40,6 +40,8 @@ import { Badge, Card, CardGrid } from '@astrojs/starlight/components';
 | Quando | O que aconteceu |
 |---|---|
 | **jul/2026** | Início do desenvolvimento, iniciativa do desenvolvedor, como infraestrutura de apoio |
+| **out/2026** | Passa a conferir a integridade dos totais históricos |
+| **dez/2026** | Botão para atualizar a planilha Controle de Saída na hora |
 | **Estado atual** | Em uso, rotina automática agendada no computador do T.I. |
 
 </div>
@@ -56,6 +58,9 @@ Faz, em intervalos predefinidos (por padrão, a cada 5 minutos), uma cópia das 
   </Card>
   <Card title="Uma fonte única de dados" icon="rocket">
     Todos os sistemas leem do mesmo lugar, então os números batem entre si. Um sistema novo só precisa consultar o que ela já oferece.
+  </Card>
+  <Card title="Atualização na hora" icon="setting">
+    Um botão atualiza a planilha Controle de Saída sem esperar a próxima rodada, e o computador de quem clica não guarda senha de banco nem credencial.
   </Card>
 </CardGrid>
 

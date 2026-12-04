@@ -1,0 +1,106 @@
+---
+title: "BaixarXML"
+description: "Extensão de navegador que baixa de uma vez os XMLs das notas fiscais no portal da SEFAZ do Acre."
+---
+
+import { Badge, Card, CardGrid } from '@astrojs/starlight/components';
+
+<div class="selos">
+  <Badge text="Em uso" variant="success" size="large" />
+</div>
+
+## Em uma frase
+
+<div class="destaque">
+
+**Baixa em lote os XMLs das notas fiscais no portal da SEFAZ do Acre, a partir da planilha que o próprio portal exporta.**
+
+</div>
+
+O XML é o arquivo oficial de uma nota fiscal eletrônica. O BaixarXML é uma extensão do navegador (um pequeno programa instalado dentro do Chrome ou do Edge) que usa o acesso já aberto no portal e baixa as notas uma a uma, sozinha.
+
+## Antes e depois
+
+<div class="antes-depois">
+
+<CardGrid>
+  <Card title="Antes" icon="information">
+    Os XMLs são baixados no portal nota por nota.
+  </Card>
+  <Card title="Depois" icon="approve-check">
+    A planilha do portal é escolhida uma vez, e o lote inteiro é baixado com um relatório da situação de cada nota.
+  </Card>
+</CardGrid>
+
+</div>
+
+## Linha do tempo
+
+<div class="tabela-centro tabela-tempo">
+
+| Quando | O que aconteceu |
+|---|---|
+| **23/10/2026** | Versão 0.1.1 entregue e em uso |
+
+</div>
+
+## Pontos fortes
+
+<CardGrid>
+  <Card title="Confere antes de baixar" icon="approve-check-circle">
+    Mostra empresa, período e quantidade de notas, separa chaves inválidas ou repetidas e recusa notas de outra empresa.
+  </Card>
+  <Card title="Continua de onde parou" icon="rocket">
+    Se o acesso expirar ou a aba for fechada, o lote é retomado sem perder o que já foi baixado.
+  </Card>
+  <Card title="Entrega organizada" icon="document">
+    Até 20 notas saem como arquivos soltos. Acima disso, num único arquivo compactado, sempre com um relatório.
+  </Card>
+  <Card title="Sem guardar senha" icon="setting">
+    Usa o acesso que a pessoa já abriu no portal, com o certificado dela.
+  </Card>
+</CardGrid>
+
+## Como usar
+
+1. Entrar no portal, abrir a tela de download de XML de NF-e, pesquisar o período e exportar a planilha.
+2. Clicar no ícone do BaixarXML e escolher a planilha.
+3. Conferir a prévia e clicar em **Baixar**, mantendo a aba aberta até terminar.
+
+## Quem está por trás
+
+<CardGrid>
+  <Card title="Quem pediu" icon="pencil">
+    **Kely Feitosa**.
+  </Card>
+  <Card title="Quem usa" icon="laptop">
+    **Kely Feitosa**.
+  </Card>
+  <Card title="Quem construiu" icon="rocket">
+    **Lucas Castro**, T.I.
+    <span class="cx-subtitulo">Nível técnico: Fullstack Pleno</span>
+  </Card>
+  <Card title="Até quando" icon="information">
+    Depende do portal da SEFAZ, e não do Meta: atualiza conforme a necessidade.
+  </Card>
+</CardGrid>
+
+## Telas
+
+**Conferência antes de baixar:**
+
+<div class="cx-print-estreito">
+
+![Prévia do lote no BaixarXML](../../../assets/baixarxml/previa.png)
+
+</div>
+
+**Lote concluído**, com as notas que falharam listadas pelo motivo e a opção de repetir só elas:
+
+<div class="cx-print-estreito">
+
+![Lote concluído no BaixarXML](../../../assets/baixarxml/pronto.png)
+
+</div>
+
+*Os prints usam dados fictícios, gerados num portal simulado, com falhas provocadas de propósito.*

@@ -1,0 +1,93 @@
+---
+title: "CooperAcesso"
+description: "Controle de acesso a eventos, com convite em QR e leitura na porta pelo celular."
+---
+
+import { Badge, Card, CardGrid } from '@astrojs/starlight/components';
+
+<div class="selos">
+  <Badge text="Pronto para uso" variant="success" size="large" />
+</div>
+
+## Em uma frase
+
+<div class="destaque">
+
+**Cada convidado recebe um convite com um QR, a equipe lê na porta pelo celular e o sistema libera a entrada uma única vez.**
+
+</div>
+
+O QR é o código quadrado que a câmera do celular lê. São dois aplicativos que se instalam direto pelo navegador, sem loja de aplicativos: o **Painel**, para a organização, e o **Scanner**, para a porta.
+
+## Antes e depois
+
+<div class="antes-depois">
+
+<CardGrid>
+  <Card title="Antes" icon="information">
+    A entrada em um evento é conferida por lista de nomes.
+  </Card>
+  <Card title="Depois" icon="approve-check">
+    A leitura do convite responde na hora se pode entrar, e fica registrado quem entrou e a que horas.
+  </Card>
+</CardGrid>
+
+</div>
+
+## Linha do tempo
+
+<div class="tabela-centro tabela-tempo">
+
+| Quando | O que aconteceu |
+|---|---|
+| **out/2026** | Desenvolvimento, motivado pela inauguração da nova filial (26/11/2026) |
+| **dez/2026** | Pronto para uso em um próximo evento |
+
+</div>
+
+## Pontos fortes
+
+<CardGrid>
+  <Card title="Entrada uma única vez" icon="approve-check-circle">
+    Se dois celulares lerem o mesmo convite, um libera e o outro avisa que a pessoa já entrou.
+  </Card>
+  <Card title="Resposta em tela cheia" icon="laptop">
+    Verde libera, amarelo avisa que já entrou, vermelho indica que não está na lista.
+  </Card>
+  <Card title="Quem chega sem convite" icon="pencil">
+    A equipe registra a entrada avulsa pelo nome, na própria porta.
+  </Card>
+  <Card title="Acompanhamento ao vivo" icon="rocket">
+    O Painel mostra quem já entrou e quem falta, e exporta a presença em planilha.
+  </Card>
+</CardGrid>
+
+## O que ele faz
+
+- Cadastro de eventos, cooperativas e convidados, um a um ou por lista
+- Geração dos convites em PDF, com o QR de cada pessoa
+- Leitura na porta, com vários celulares ao mesmo tempo
+- Planilhas de presença ao final
+
+## O que falta para entrar em uso
+
+1. A lista de convidados confirmada de um evento
+2. Um teste de leitura com o convite impresso
+
+## Quem está por trás
+
+<CardGrid>
+  <Card title="Quem pediu" icon="pencil">
+    Iniciativa do desenvolvedor, para a inauguração da nova filial.
+  </Card>
+  <Card title="Quem vai usar" icon="laptop">
+    A organização do evento e a equipe da porta.
+  </Card>
+  <Card title="Quem construiu" icon="rocket">
+    **Lucas Castro**, T.I.
+    <span class="cx-subtitulo">Nível técnico: Fullstack Pleno</span>
+  </Card>
+  <Card title="Até quando" icon="information">
+    Reaproveitável em outros eventos, não depende do Meta.
+  </Card>
+</CardGrid>

@@ -8,6 +8,21 @@ O estado atual, o que já foi feito e as tarefas pendentes estão em [`TODO.md`]
 `npm run dev` (site em localhost:4321). As fichas em `src/content/docs/catalogo/` são editadas à mão (fonte única);
 os scripts que geraram as fichas iniciais estão aposentados em `tools/_arquivo/` e **não devem ser rodados** (sobrescreveriam as edições).
 
+## Ao criar ou mudar uma ficha (conferir sempre)
+
+O que muda junto, no mesmo trabalho:
+
+1. **Menu:** `astro.config.mjs` (ficha nova).
+2. **Página inicial:** `src/content/docs/index.mdx` (os quatro contadores e o texto de cada um).
+3. **Por situação:** `catalogo/situacao.md` (linhas e totais).
+4. **Listas:** `catalogo/index.mdx` e o índice do grupo (`sistemas/index.mdx`, `planilhas/index.md` ou
+   `automacoes/index.md`).
+5. **Onde está o código:** `catalogo/repositorios.md`, quando o item ganha ou muda de repositório na organização.
+6. **Protocolos:** o da ficha nova precisa ser gerado de novo e assinado (`tools/gerar_pdf.py`).
+7. **Changelog** deste repositório e **glossário**, se entrou termo novo.
+
+Contagem: cada ficha é uma solução, em um único estágio. Módulo novo de um sistema não soma.
+
 ## Problema que este projeto resolve
 
 Lucas (matriz, T.I.) desenvolveu e vem desenvolvendo dezenas de sistemas,

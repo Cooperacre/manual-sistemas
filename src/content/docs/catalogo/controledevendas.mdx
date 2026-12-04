@@ -1,6 +1,6 @@
 ---
 title: "Controle de Vendas"
-description: "Aplicativo que busca as notas e cupons informados na aba DADOS do Controle de Saída e gera as planilhas prontas para o controle de vendas do Comercial e a C.G.V. da Cobrança, sem digitação."
+description: "Aplicativo que busca as notas e cupons informados na aba DADOS do Controle de Saída e gera as planilhas prontas para o controle de vendas do Comercial, a C.G.V. da Cobrança e o estoque do balcão da Lojinha, sem digitação."
 ---
 
 import { Badge, Card, CardGrid } from '@astrojs/starlight/components';
@@ -13,7 +13,7 @@ import { Badge, Card, CardGrid } from '@astrojs/starlight/components';
 
 <div class="destaque">
 
-**A partir do número das notas ou cupons, gera a planilha pronta para o controle de vendas do Comercial e para a C.G.V. da Cobrança, sem digitação.**
+**A partir do número das notas ou cupons, gera a planilha pronta para o controle de vendas do Comercial, para a C.G.V. da Cobrança e para o estoque do balcão da Lojinha, sem digitação.**
 
 </div>
 
@@ -44,6 +44,7 @@ Até 50 pedidos por dia eram inseridos à mão nos controles dos setores. O sist
 | **ago/2026** | Primeira versão do aplicativo |
 | **22/09/2026** | Versão CGV ganha suporte a castanha, além de palmito e polpa |
 | **set/2026** | Em uso, aplicativo instalado nos computadores dos setores |
+| **20/10/2026** | Cada setor passa a ter o seu aplicativo, e entra o módulo da Lojinha |
 
 </div>
 
@@ -70,7 +71,9 @@ Até 50 pedidos por dia eram inseridos à mão nos controles dos setores. O sist
 
 **Versão CGV (Cobrança):** a partir dos números de nota, monta a planilha da C.G.V. de Clientes Diversos, uma para cada produto: polpa, palmito e castanha.
 
-**Nas duas versões:** lê a aba DADOS do Controle de Saída (planilha online) diretamente, sem exportar nem copiar dados, e gera um arquivo `.xlsx` pronto para copiar e colar.
+**Módulo Lojinha (Estoque Balcão):** a partir dos números das NFC-e (a nota fiscal de venda ao consumidor), gera uma aba para cada aba da planilha de estoque do balcão, com as linhas de saída prontas para colar, em ordem de data de faturamento e já com as fórmulas de total e saldo.
+
+**Em todos os módulos:** lê a aba DADOS do Controle de Saída (planilha online) diretamente, sem exportar nem copiar dados, e gera um arquivo `.xlsx` pronto para copiar e colar.
 
 O sistema **não calcula nem gera a comissão**, só alimenta os controles com dados corretos.
 
@@ -84,6 +87,8 @@ O sistema **não calcula nem gera a comissão**, só alimenta os controles com d
     **Comercial Polpa**, com a sua versão.
 
     **Cobrança**, com a sua versão.
+
+    **Amanda Oliveira**, responsável pela Lojinha, com o módulo da Lojinha.
   </Card>
   <Card title="Quem construiu" icon="rocket">
     **Lucas Castro**, T.I.
@@ -129,4 +134,4 @@ Resultado da versão CGV (polpa): uma linha por nota, com quilos e valor de cada
 
 ## Planilhas relacionadas
 
-Controle de Saída (aba DADOS), controle de vendas do Comercial e C.G.V. da Cobrança (polpa, palmito e castanha).
+Controle de Saída (aba DADOS), controle de vendas do Comercial e C.G.V. da Cobrança (polpa, palmito e castanha) e Controle de Estoque Balcão da Lojinha.

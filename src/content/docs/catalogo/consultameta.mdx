@@ -42,6 +42,7 @@ Os dados vêm do [Meta Pipeline](/catalogo/meta-pipeline/), que traz as informa�
 | Quando | O que aconteceu |
 |---|---|
 | **set/2026** | Início do desenvolvimento, iniciativa do desenvolvedor |
+| **out/2026** | Calculadora de juros de boleto, lançamento contábil da transferência e ajustes para celular |
 </div>
 
 ## Pontos fortes
@@ -59,6 +60,12 @@ Os dados vêm do [Meta Pipeline](/catalogo/meta-pipeline/), que traz as informa�
   <Card title="Qualquer época, na hora" icon="rocket">
     Basta escolher o ano: pedidos recentes e antigos aparecem com o mesmo nível de detalhe, sem abrir o sistema de gestão.
   </Card>
+  <Card title="Lançamento contábil organizado" icon="document">
+    Na nota de transferência da Matriz para a Filial 9, soma as embalagens de cada produto e lista débito, crédito e valor na ordem usada pela contabilidade, pronto para lançar no Domínio (o sistema contábil).
+  </Card>
+  <Card title="Calculadora de juros" icon="setting">
+    Calcula multa, juros, dias de atraso e total de um boleto vencido, com os percentuais que estão no próprio boleto.
+  </Card>
 </CardGrid>
 
 ## Como usar
@@ -71,6 +78,9 @@ Escolha o ano, digite o número do pedido, da nota fiscal ou do cupom e faça a 
 - Mostra cliente, vendedor, datas, itens e totais
 - Situação de faturamento (faturado, cancelado) e, quando cancelado, quem cancelou
 - Situação de pagamento (baixado ou em aberto), com forma de pagamento, valor, datas e conta do lançamento
+- Quem lançou o pagamento e quem deu a baixa
+- Lançamento contábil da transferência para a Filial 9, com aviso dos itens ainda sem conta cadastrada
+- Calculadora de juros de boleto, aberta de qualquer tela
 
 ## Quem está por trás
 
@@ -103,4 +113,16 @@ Pedido cancelado, com o motivo e quem cancelou (aparece ao clicar na etiqueta):
 
 ![Consulta de um pedido cancelado](../../../assets/consultameta/cancelado.png)
 
-*Os prints usam dados fictícios, gerados na própria tela do sistema.*
+**Lançamento contábil** da nota de transferência:
+
+![Lançamento contábil no Consulta Meta](../../../assets/consultameta/lancamento.png)
+
+**Calculadora de juros de boleto:**
+
+<div class="cx-print-estreito">
+
+![Calculadora de juros de boleto](../../../assets/consultameta/calculadora.png)
+
+</div>
+
+*Os prints usam dados fictícios (inclusive os números das contas), gerados na própria tela do sistema.*
