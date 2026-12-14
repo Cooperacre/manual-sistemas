@@ -223,6 +223,7 @@ export default defineConfig({
 						{ label: 'Desenvolvimento com IA', slug: 'governanca/desenvolvimento-com-ia' },
 						{ label: 'Vibe coding', slug: 'governanca/vibe-coding' },
 						{ label: 'Credenciais e backup', slug: 'governanca/credenciais-e-backup' },
+						{ label: 'Checklist de segurança web', slug: 'governanca/seguranca-web' },
 					],
 				},
 			],
