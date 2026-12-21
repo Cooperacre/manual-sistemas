@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vitrine da interface Cooperacre</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="cooperacre.css">
+<link rel="stylesheet" href="cooperacre-efeitos.css">
+<style>
+body{margin:0}
+.v{max-width:1080px;margin:0 auto;padding:24px;display:grid;gap:36px}
+section{display:grid;gap:12px;min-width:0}
+h2{font:700 18px var(--ca-titulo);margin:0}
+code{font-size:12px;color:var(--ca-suave);overflow-wrap:anywhere}
+</style>
+</head>
+<body class="ca-pagina ca-efeitos">
+<main class="v">
+<header class="ca-cabecalho">
+  <div><h1 class="ca-titulo">Vitrine da interface Cooperacre</h1><p>Versão 0.1.0. Todos os dados são inventados.</p></div>
+  <div class="ca-acoes"><button class="ca-btn" onclick="document.body.classList.toggle('ca-efeitos')">Com / sem efeitos</button><button class="ca-btn" onclick="document.body.classList.toggle('dark')">Claro / escuro</button></div>
+</header>
+
+<section><h2>1. Cartões de número</h2><code>ca-painel, ca-card ca-kpi, ca-kpi--heroi, ca-barras</code>
+<div class="ca-painel">
+  <div class="ca-card ca-kpi ca-kpi--heroi"><span class="ca-kpi-rotulo">Receita faturada no período</span><span class="ca-kpi-valor">R$ 2.036.354</span><span class="ca-selo ca-selo--sobe">6,2%</span>
+    <ul class="ca-barras"><li style="--v:52">jun</li><li style="--v:68">jul</li><li style="--v:61">ago</li><li style="--v:96">set</li><li style="--v:76">out</li><li style="--v:84">nov</li></ul></div>
+  <div class="ca-card ca-kpi"><span class="ca-kpi-rotulo">Comissão do período</span><span class="ca-kpi-valor">R$ 228.487,50</span><span class="ca-selo ca-selo--sobe">3,1%</span></div>
+  <div class="ca-card ca-kpi"><span class="ca-kpi-rotulo">Peso faturado</span><span class="ca-kpi-valor">8.940 kg</span><span class="ca-selo ca-selo--cai">4,8%</span></div>
+  <div class="ca-card ca-kpi"><span class="ca-kpi-rotulo">Vendas no ciclo</span><span class="ca-kpi-valor">447</span><span class="ca-selo">estável</span></div>
+  <div class="ca-card ca-kpi ca-kpi--ruim"><span class="ca-kpi-rotulo">Divergências</span><span class="ca-kpi-valor">12</span><button class="ca-btn ca-btn--discreto">ver lista</button></div>
+</div></section>
+
+<section><h2>2. Selos</h2><code>ca-selo, --sobe, --cai, --aviso</code>
+<div class="ca-acoes"><span class="ca-selo ca-selo--sobe">6,2%</span><span class="ca-selo ca-selo--cai">4,8%</span><span class="ca-selo ca-selo--aviso">4 pedidos sem nota</span><span class="ca-selo">Automático</span></div></section>
+
+<section><h2>3. Tabela</h2><code>ca-rolagem, ca-tabela, ca-num, ca-chave</code>
+<div class="ca-card"><h3 class="ca-card-titulo">Comissão por vendedor</h3><div class="ca-rolagem"><table class="ca-tabela">
+<thead><tr><th>Vendedor</th><th class="ca-num">Vendas pagas</th><th class="ca-num ca-chave">Comissão</th><th class="ca-num">Sem nota</th></tr></thead>
+<tbody>
+<tr><td>Vendedor A</td><td class="ca-num">62.480,00</td><td class="ca-num ca-chave">1.874,40</td><td class="ca-num"><span class="ca-selo ca-selo--aviso">4 pedidos</span></td></tr>
+<tr><td>Vendedor B</td><td class="ca-num">47.150,00</td><td class="ca-num ca-chave">1.414,50</td><td class="ca-num">0</td></tr>
+<tr><td>Vendedor C</td><td class="ca-num">41.900,00</td><td class="ca-num ca-chave">1.257,00</td><td class="ca-num"><span class="ca-selo ca-selo--aviso">2 pedidos</span></td></tr>
+</tbody>
+<tfoot><tr><td>Total</td><td class="ca-num">151.530,00</td><td class="ca-num ca-chave">4.545,90</td><td class="ca-num">6</td></tr></tfoot>
+</table></div></div></section>
+
+<section><h2>4. Menu lateral e cabeçalho</h2><code>ca-menu, ca-menu-marca, ca-menu-grupo, ca-cabecalho</code>
+<div class="ca-card" style="padding:0;display:grid;grid-template-columns:minmax(150px,220px) 1fr;overflow:hidden">
+<nav class="ca-menu"><div class="ca-menu-marca">Cooperacre</div><div class="ca-menu-grupo">Geral</div><a href="#" aria-current="page">Panorama</a><a href="#">Oráculo</a><div class="ca-menu-grupo">Comercial</div><a href="#">Comissão</a><a href="#">Metas</a></nav>
+<div style="padding:20px;min-width:0"><div class="ca-cabecalho"><div><h3 class="ca-titulo">Panorama</h3><p>Ciclo 27/11/2026 a 28/12/2026</p></div><div class="ca-acoes"><button class="ca-btn">Imprimir</button><button class="ca-btn ca-btn--primario">Atualizar</button></div></div></div>
+</div></section>
+
+<section><h2>5. Botões e filtro de período</h2><code>ca-btn, --primario, --discreto, ca-periodo</code>
+<div class="ca-acoes"><button class="ca-btn ca-btn--primario">Atualizar</button><button class="ca-btn">Ciclo anterior</button><button class="ca-btn ca-btn--discreto">ver pedidos</button><button class="ca-btn" disabled>Desativado</button></div>
+<div><div class="ca-periodo" id="periodo"><button aria-pressed="true">Ciclo atual</button><button aria-pressed="false">30 dias</button><button aria-pressed="false">90 dias</button><button aria-pressed="false">Ano</button></div></div></section>
+
+<section><h2>6. Barra de meta</h2><code>ca-meta style="--v:72"</code>
+<div class="ca-card"><h3 class="ca-card-titulo">Meta de kg</h3><div class="ca-meta" style="--v:72" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" aria-label="Meta de kg"></div><p class="ca-suave" style="margin:8px 0 0">8.940 de 12.400 kg (72%)</p></div></section>
+
+<section><h2>7. Avisos</h2><code>ca-aviso, --ok, --atencao, --erro</code>
+<div class="ca-aviso">Base atualizada até 21/12/2026.</div>
+<div class="ca-aviso ca-aviso--ok">Planilhas conferidas, nenhuma divergência.</div>
+<div class="ca-aviso ca-aviso--atencao">57 pedidos ainda sem nota fiscal.</div>
+<div class="ca-aviso ca-aviso--erro">Não foi possível ler a planilha. Feche o arquivo e tente de novo.</div></section>
+
+<section><h2>8. Carregamento</h2><code>ca-carregando, conferente, ca-etapas</code>
+<div class="ca-card ca-carregando"><svg class="conferente" viewBox="0 0 168 112" width="168" height="112" aria-hidden="true" focusable="false">
+        <ellipse class="cf-sombra" cx="84" cy="104" rx="70" ry="5" />
+        <g class="cf-boneco">
+          <path class="cf-corpo" d="M14 102c0-22 8-37 22-37s22 15 22 37z" />
+          <path class="cf-braco" d="M50 80c6 1 12 0 16-3" />
+          <circle class="cf-rosto" cx="36" cy="50" r="13" />
+          <path class="cf-cabelo" d="M23 48c0-10 6-16 14-16s13 6 12 14c-5-4-13-5-20-1z" />
+          <g class="cf-olhos"><circle cx="31" cy="52" r="1.6" /><circle cx="41" cy="52" r="1.6" /></g>
+          <path class="cf-boca" d="M33 57.5q3 2.2 6 0" />
+        </g>
+        <g class="cf-planilha">
+          <rect class="cf-folha" x="66" y="12" width="92" height="86" rx="8" />
+          <path class="cf-cabecalho" d="M66 20a8 8 0 0 1 8-8h76a8 8 0 0 1 8 8v6H66z" />
+          <g class="cf-linha" style="--i:0"><rect class="cf-luz" x="70" y="30" width="84" height="10" rx="3" /><rect class="cf-dado" x="74" y="33" width="16" height="4" rx="2" /><rect class="cf-dado" x="96" y="33" width="34" height="4" rx="2" /><path class="cf-check" d="M140 35l3 3 5-6" /></g>
+          <g class="cf-linha" style="--i:1"><rect class="cf-luz" x="70" y="43" width="84" height="10" rx="3" /><rect class="cf-dado" x="74" y="46" width="16" height="4" rx="2" /><rect class="cf-dado" x="96" y="46" width="26" height="4" rx="2" /><path class="cf-check" d="M140 48l3 3 5-6" /></g>
+          <g class="cf-linha" style="--i:2"><rect class="cf-luz" x="70" y="56" width="84" height="10" rx="3" /><rect class="cf-dado" x="74" y="59" width="16" height="4" rx="2" /><rect class="cf-dado" x="96" y="59" width="30" height="4" rx="2" /><path class="cf-check" d="M140 61l3 3 5-6" /></g>
+          <g class="cf-linha" style="--i:3"><rect class="cf-luz" x="70" y="69" width="84" height="10" rx="3" /><rect class="cf-dado" x="74" y="72" width="16" height="4" rx="2" /><rect class="cf-dado" x="96" y="72" width="22" height="4" rx="2" /><path class="cf-check" d="M140 74l3 3 5-6" /></g>
+          <g class="cf-linha" style="--i:4"><rect class="cf-luz" x="70" y="82" width="84" height="10" rx="3" /><rect class="cf-dado" x="74" y="85" width="16" height="4" rx="2" /><rect class="cf-dado" x="96" y="85" width="32" height="4" rx="2" /><path class="cf-check" d="M140 87l3 3 5-6" /></g>
+        </g>
+        <g class="cf-lupa">
+          <circle class="cf-lente" cx="128" cy="35" r="9" />
+          <path class="cf-cabo" d="M134.5 41.5l7 7" />
+        </g>
+      </svg>
+<h3 class="ca-card-titulo">Lendo as planilhas</h3><div class="ca-meta" style="--v:60"></div><b>60%</b>
+<ul class="ca-etapas"><li class="feita">Vendas e comissões</li><li class="feita">Erros das planilhas</li><li>Comparação com o Meta</li></ul></div></section>
+</main>
+<script>
+document.getElementById('periodo').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  e.currentTarget.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+if(location.search.includes('escuro'))document.body.classList.add('dark');
+</script>
+<script src="cooperacre-efeitos.js"></script>
+</body>
+</html>

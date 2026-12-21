@@ -1,0 +1,88 @@
+/* Camada de efeitos (opcional). Carregar depois de cooperacre.css e pôr a classe "ca-efeitos" no <body>.
+   Tabela, texto e selo continuam limpos: o efeito fica na superfície. */
+:root {
+  --ca-fx-luz-topo: #fff;
+  --ca-fx-base: #e9efe6;
+  --ca-fx-traco: rgb(20 83 45 / .13);
+  --ca-fx-traco-forte: rgb(21 128 61 / .42);
+  --ca-fx-aresta: #b7cdb9;
+  --ca-fx-aresta-fim: #95b29a;
+  --ca-fx-desenho: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22360%22 height=%22360%22 viewBox=%220 0 360 360%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.6%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E %3Cg transform=%22translate(30 34) rotate(-24)%22%3E%3Cpath d=%22M0 40C6 8 44-8 84 4 74 38 36 56 0 40Z%22/%3E%3Cpath d=%22M0 40 68 12M22 31l2-16M38 24l3-14M22 31l18 8M38 24l20 6%22/%3E%3C/g%3E %3Cg transform=%22translate(196 30)%22%3E%3Ccircle cx=%2244%22 cy=%2246%22 r=%2234%22/%3E%3Cpath d=%22M28 16c10 8 24 8 32 0M26 36l8 6M48 34l6 8M62 52l8 2M30 58l10 2M46 66l6 8M22 48l4 2%22/%3E%3C/g%3E %3Cg transform=%22translate(300 118) rotate(28)%22%3E%3Cpath d=%22M0 34C-4 12 10-6 26 0c14 12 10 40-4 52C10 56 2 48 0 34Z%22/%3E%3Cpath d=%22M8 40C6 24 12 12 22 6%22/%3E%3C/g%3E %3Cg transform=%22translate(92 138)%22%3E%3Cpath d=%22M40 0C36 18 24 28 8 36M40 0c4 20 16 30 34 36M40 0c-2 26 0 42-4 58%22/%3E%3Ccircle cx=%228%22 cy=%2244%22 r=%228%22/%3E%3Ccircle cx=%2222%22 cy=%2254%22 r=%228%22/%3E%3Ccircle cx=%2236%22 cy=%2268%22 r=%228%22/%3E%3Ccircle cx=%2252%22 cy=%2256%22 r=%228%22/%3E%3Ccircle cx=%2266%22 cy=%2246%22 r=%228%22/%3E%3Ccircle cx=%2280%22 cy=%2242%22 r=%227%22/%3E%3C/g%3E %3Cg transform=%22translate(222 188) rotate(-14)%22%3E%3Cpath d=%22M0 26C4 4 34-8 62 2c22 10 22 32 2 44C38 58-2 50 0 26Z%22/%3E%3Cpath d=%22M0 26H-10M14 12c14 8 32 8 46 2M12 40c16-8 34-8 50 0%22/%3E%3C/g%3E %3Cg transform=%22translate(26 250) rotate(18)%22%3E%3Cpath d=%22M26 0C38 18 50 32 50 48a24 24 0 1 1-48 0C2 32 14 18 26 0Z%22/%3E%3Cpath d=%22M14 50c0 8 4 12 10 14%22/%3E%3C/g%3E %3Cg transform=%22translate(140 262) rotate(36)%22%3E%3Cpath d=%22M0 30C10 2 46-6 72 6 58 36 24 46 0 30Z%22/%3E%3Cpath d=%22M0 30 58 10%22/%3E%3C/g%3E %3Cg transform=%22translate(270 280) rotate(-20)%22%3E%3Cpath d=%22M0 30C-2 10 14-4 32 2c10 16 4 38-12 46C8 48 2 40 0 30Z%22/%3E%3Cpath d=%22M8 34C8 20 16 10 26 6%22/%3E%3C/g%3E %3C/svg%3E");
+  --ca-fx-vidro: linear-gradient(145deg, rgb(255 255 255 / .97), rgb(250 253 250 / .9));
+  --ca-fx-borda: rgb(21 128 61 / .16);
+  --ca-fx-brilho: rgb(134 239 172 / .35);
+  --ca-fx-foco: #16a34a;
+}
+.dark {
+  --ca-fx-luz-topo: rgb(255 255 255 / .16);
+  --ca-fx-base: #0a120e;
+  --ca-fx-traco: rgb(134 239 172 / .075);
+  --ca-fx-traco-forte: rgb(134 239 172 / .34);
+  --ca-fx-aresta: #0f2a1b;
+  --ca-fx-aresta-fim: #061209;
+  --ca-fx-vidro: linear-gradient(145deg, rgb(32 48 39 / .95), rgb(20 31 25 / .92));
+  --ca-fx-borda: rgb(255 255 255 / .12);
+  --ca-fx-brilho: rgb(255 255 255 / .11);
+  --ca-fx-foco: #86efac;
+}
+
+@layer components {
+  /* fundo desenhado; perto do mouse o traço aparece mais */
+  .ca-efeitos { background: var(--ca-fx-base); min-height: 100vh; isolation: isolate; }
+  .ca-efeitos::before, .ca-efeitos::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--ca-fx-traco); mask: var(--ca-fx-desenho) 0 0 / 360px 360px; }
+  .ca-efeitos::after { background: var(--ca-fx-traco-forte); mask: var(--ca-fx-desenho) 0 0 / 360px 360px, radial-gradient(circle 240px at var(--ca-mx, -500px) var(--ca-my, -500px), #000, transparent); mask-composite: intersect; }
+
+  /* vidro */
+  .ca-efeitos .ca-card { position: relative; background: var(--ca-fx-vidro); border: 0; border-radius: 18px; box-shadow: inset 0 1px 0 var(--ca-fx-luz-topo), -1px 1px 0 0 var(--ca-fx-aresta), -2px 2px 0 0 var(--ca-fx-aresta), -3px 3px 0 0 var(--ca-fx-aresta), -4px 4px 0 0 var(--ca-fx-aresta), -5px 5px 0 0 var(--ca-fx-aresta), -6px 6px 0 0 var(--ca-fx-aresta), -7px 7px 0 0 var(--ca-fx-aresta), -8px 8px 0 0 var(--ca-fx-aresta), -9px 9px 0 0 var(--ca-fx-aresta), -10px 10px 0 0 var(--ca-fx-aresta), -11px 11px 0 0 var(--ca-fx-aresta-fim), -24px 30px 34px -12px rgb(6 30 16 / .42); margin: 0 0 11px 11px; backdrop-filter: blur(18px) saturate(1.5); }
+  .ca-efeitos .ca-card::before { content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1.5px; pointer-events: none;
+    background: radial-gradient(240px circle at var(--x, -300px) var(--y, -300px), var(--ca-fx-foco), transparent 60%);
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite: exclude; }
+
+  /* inclinação e reflexo de luz só nos cartões de número */
+  .ca-efeitos .ca-kpi { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .25s ease-out, translate .25s ease-out; }
+  .ca-efeitos .ca-kpi:hover { translate: 4px -4px; }
+  /* destaque vai na lateral do bloco, sem contorno na frente */
+  .ca-efeitos .ca-kpi--destaque, .ca-efeitos .ca-kpi--heroi { --ca-fx-aresta: color-mix(in srgb, var(--ca-verde) 68%, var(--ca-fx-base)); --ca-fx-aresta-fim: var(--ca-verde); }
+  .ca-efeitos .ca-kpi::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+    background: radial-gradient(280px circle at var(--x, -300px) var(--y, -300px), var(--ca-fx-brilho), transparent 60%); }
+
+  /* barras com volume */
+  .ca-efeitos .ca-barras { gap: 18px; }
+  .ca-efeitos .ca-barras li::before { background: linear-gradient(#4ade80, #15803d); border-radius: 2px; box-shadow: -1px 1px 0 #0f5c2c, -2px 2px 0 #0f5c2c, -3px 3px 0 #0f5c2c, -4px 4px 0 #0f5c2c, -5px 5px 0 #0f5c2c, -6px 6px 0 #0f5c2c, -10px 8px 16px rgb(0 0 0 / .18); transform-origin: bottom; animation: ca-fx-subir .9s cubic-bezier(.2,.9,.2,1) both; }
+
+  /* menu, botões, período e meta */
+  .ca-efeitos .ca-menu { background: transparent; border-color: var(--ca-fx-borda); }
+  .ca-efeitos .ca-menu a[aria-current="page"], .ca-efeitos .ca-btn--primario, .ca-efeitos .ca-periodo [aria-pressed="true"] {
+    background: linear-gradient(180deg, color-mix(in srgb, var(--ca-verde) 86%, #fff), var(--ca-verde)); box-shadow: 0 8px 20px -8px var(--ca-verde), inset 0 1px 0 rgb(255 255 255 / .3); }
+  .ca-efeitos .ca-btn { transition: translate .15s, box-shadow .15s; }
+  .ca-efeitos .ca-btn:not(:disabled):hover { translate: 0 -2px; box-shadow: 0 10px 22px -10px var(--ca-verde); }
+  .ca-efeitos .ca-periodo { background: var(--ca-fx-vidro); border-color: var(--ca-fx-borda); backdrop-filter: blur(14px); }
+  .ca-efeitos .ca-meta { box-shadow: inset 0 1px 3px rgb(0 0 0 / .18); }
+  .ca-efeitos .ca-meta::before { background: linear-gradient(100deg, transparent 35%, rgb(255 255 255 / .55) 50%, transparent 65%) 0 0 / 220% 100%, var(--ca-verde); animation: ca-fx-luz 2.8s linear infinite; }
+
+  @keyframes ca-fx-subir { from { transform: scaleY(0); } }
+  @keyframes ca-fx-luz { from { background-position: 120% 0, 0 0; } to { background-position: -100% 0, 0 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .ca-efeitos .ca-barras li::before, .ca-efeitos .ca-meta::before, .ca-efeitos .ca-btn, .ca-efeitos .ca-kpi { animation: none; transition: none; }
+  }
+}
+
+/* Variante "macio" (soft 3D), em comparação: classe "ca-macio" junto de "ca-efeitos".
+   Espessura por luz no topo, lábio curto embaixo e sombra macia. Sem lateral, sem vidro, sem inclinação. */
+@layer components {
+  .ca-efeitos.ca-macio .ca-card {
+    margin: 0 0 8px 7px; border-radius: 16px; backdrop-filter: none;
+    --ca-macio-labio: #c9d8cb;
+    background: linear-gradient(180deg, #ffffff, #f3f7f3);
+    box-shadow: inset 0 2px 1px #fff, inset 0 -4px 8px rgb(20 60 35 / .08), -1px 1px 0 -1px var(--ca-macio-labio), -2px 2px 0 -1px var(--ca-macio-labio), -3px 3px 0 -1px var(--ca-macio-labio), -4px 4px 0 -1px var(--ca-macio-labio), -5px 5px 0 -1px var(--ca-macio-labio), -6px 6px 0 -1px var(--ca-macio-labio), -16px 20px 26px -10px rgb(20 50 30 / .34), 0 3px 6px rgb(20 50 30 / .08);
+  }
+  .ca-efeitos.ca-macio.dark .ca-card, .dark .ca-efeitos.ca-macio .ca-card {
+    --ca-macio-labio: #0a140e;
+    background: linear-gradient(180deg, #223229, #1a271f);
+    box-shadow: inset 0 2px 1px rgb(255 255 255 / .12), inset 0 -4px 8px rgb(0 0 0 / .25), -1px 1px 0 -1px var(--ca-macio-labio), -2px 2px 0 -1px var(--ca-macio-labio), -3px 3px 0 -1px var(--ca-macio-labio), -4px 4px 0 -1px var(--ca-macio-labio), -5px 5px 0 -1px var(--ca-macio-labio), -6px 6px 0 -1px var(--ca-macio-labio), -16px 20px 26px -10px rgb(0 0 0 / .6);
+  }
+  .ca-efeitos.ca-macio .ca-kpi { transform: none; }
+  .ca-efeitos.ca-macio .ca-kpi:hover { translate: 0 -4px; }
+  .ca-efeitos.ca-macio .ca-kpi--destaque, .ca-efeitos.ca-macio .ca-kpi--heroi { --ca-macio-labio: #5f9f6b; background: linear-gradient(180deg, #e9f7ec, #cfead5); }
+  .ca-efeitos.ca-macio.dark .ca-kpi--destaque, .ca-efeitos.ca-macio.dark .ca-kpi--heroi { background: linear-gradient(180deg, #24482f, #1a3524); }
+}

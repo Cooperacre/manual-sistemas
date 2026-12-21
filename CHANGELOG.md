@@ -7,6 +7,7 @@ O número atual vive em `package.json` (`version`, hoje 0.1.0).
 ## [Não lançado]
 
 ### Adicionado
+- Biblioteca de interface 0.1.0 em `modelos/interface/` (CSS dos componentes, camada de efeitos e vitrine), para Análise Comercial e Comissão. Aplicada primeiro no Comissão.
 - Governança: página "Checklist de segurança web" (acesso, dados do navegador, texto digitado, sessão e portão de publicação, com teste rápido de 3 minutos). Não muda o `GOVERNANCA.md` do padrão.
 - Fichas do BaixarXML (em uso) e do CooperAcesso (pronto para uso). O catálogo passa a ter 25 soluções.
 - Consulta Meta: lançamento contábil da transferência, calculadora de juros e quem lançou e baixou o pagamento, com prints.
