@@ -64,6 +64,7 @@ Quando a divergência aparece no dia em que aconteceu, ela se corrige em minutos
 | **out/2026** | A pedido de Giulia: ficha por vendedor e em partes, com conferência automática |
 | **nov/2026** | A pedido de Giulia: aviso de nota paga sem baixa no Meta e supermercado separado nos períodos anteriores |
 | **dez/2026** | A pedido de Giulia: aviso de pedido de polpa com peso errado |
+| **dez/2026** | Painel com visual novo: ciclos na lista, comparação com o ciclo anterior e lista de erros com "OK" do dia |
 </div>
 
 ## Pontos fortes
@@ -79,7 +80,7 @@ Quando a divergência aparece no dia em que aconteceu, ela se corrige em minutos
     O total apurado da comissão precisa sempre bater com a soma das partes: uma checagem automática contra erro de cálculo, a cada rodada.
   </Card>
   <Card title="Checklist para corrigir" icon="rocket">
-    O painel imprime um checklist das divergências do filtro atual, com uma caixa para marcar cada correção feita, pensado para o uso real de quem concilia.
+    Cada erro mostra o valor errado, o certo e onde corrigir, com um atalho que abre o pedido no [Consultameta](/catalogo/consultameta/). Dá para imprimir a lista e marcar o "OK" do dia, que vale só até o dia seguinte.
   </Card>
 </CardGrid>
 
@@ -95,9 +96,9 @@ Quando a divergência aparece no dia em que aconteceu, ela se corrige em minutos
 - Nota **paga na planilha de Cobranças e ainda sem baixa** no Meta
 - Pedido de polpa com **peso diferente** da quantidade de pacotes vezes a embalagem
 
-![Resumo do painel: comissão do ciclo, vendas do período e divergências encontradas](../../../assets/comissao/dashboard-resumo.png)
+![Resumo do painel: comissão do ciclo, vendas do período, erros encontrados e comissão por vendedor](../../../assets/comissao/dashboard-resumo.png)
 
-Trecho da lista de divergências encontradas entre Comercial e Cobranças, com o tipo, o arquivo e a linha exata de cada uma:
+Lista de erros a corrigir, com o responsável, o valor errado, o certo e a linha exata de cada um:
 
 ![Lista de divergências](../../../assets/comissao/reconciliacao-1.png)
 
@@ -156,7 +157,7 @@ A conferência entre os três controles passou a acontecer **todo dia**, em vez 
 
 ## Telas do sistema
 
-*Os prints acima usam nomes de clientes e de vendedores fictícios, gerados a partir de uma cópia anonimizada das planilhas reais. Os valores de venda são reais, de um ciclo já fechado.*
+*Os prints acima usam nomes de clientes e de vendedores fictícios. Nos prints do painel os valores em reais também são fictícios; nos prints da ficha, são reais, de um ciclo já fechado.*
 
 ## Planilhas relacionadas
 
